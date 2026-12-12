@@ -158,6 +158,15 @@ AI_JOB_SALARY_PREDICTION/
 
 **GitHub:** [hemanagababubattini](https://github.com/hemanagababubattini)
 
+
+## 🚀 Live Demo
+
+The AI Job Salary Prediction application is deployed on Streamlit Community Cloud.
+
+**[Open Live App – AI Job Salary Prediction](https://aijobsalaryprediction-ntjlayugj8gvehukyjtnv5.streamlit.app/)**
+
+
+
 ---
 
 *Developed as an end-to-end Applied Machine Learning project.*
