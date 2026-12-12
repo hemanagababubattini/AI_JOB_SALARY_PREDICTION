@@ -1,0 +1,8 @@
+@"
+venv/
+.vscode/
+__pycache__/
+*.pyc
+final_salary_prediction_model.pkl
+.streamlit/secrets.toml
+"@ | Set-Content .gitignore
